@@ -1,0 +1,41 @@
+.carousel {
+  width: 90vw;
+  margin: 24px auto;
+  overflow: hidden;
+  border-radius: 16px;
+  background: #f8fafc;
+}
+
+.carousel__track {
+  display: flex;
+  transition: transform 0.6s ease-in-out;
+}
+
+.carousel__item {
+  min-width: 100%;
+  position: relative;
+}
+
+.carousel__item img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  display: block;
+}
+
+.carousel__price {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #0f172a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 18px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
